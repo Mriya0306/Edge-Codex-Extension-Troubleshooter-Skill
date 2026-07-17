@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edge Codex 扩展排障"
+  short_description: "修复 Edge 中 ChatGPT/Codex 扩展无法连接"
+  default_prompt: "Use $edge-codex-extension-troubleshooter to diagnose and repair the Edge ChatGPT/Codex extension connection on Windows."
